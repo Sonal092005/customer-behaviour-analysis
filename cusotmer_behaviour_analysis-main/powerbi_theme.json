@@ -1,0 +1,33 @@
+{
+  "name": "Customer Behaviour Analysis",
+  "dataColors": [
+    "#1F3A5F",
+    "#D97706",
+    "#10B981",
+    "#2563EB",
+    "#EF4444",
+    "#6B7280"
+  ],
+  "background": "#F7F7F5",
+  "foreground": "#1F2937",
+  "tableAccent": "#D97706",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12,
+            "color": { "solid": { "color": "#1F3A5F" } }
+          }
+        ],
+        "labels": [
+          {
+            "fontFamily": "Segoe UI",
+            "color": { "solid": { "color": "#1F2937" } }
+          }
+        ]
+      }
+    }
+  }
+}
